@@ -1,0 +1,29 @@
+:root {
+  --vp-c-brand-1: #255d41;
+  --vp-c-brand-2: #326e50;
+  --vp-c-brand-3: #265d43;
+  --vp-c-brand-soft: #cfe9db;
+  --vp-home-hero-name-color: var(--vp-c-brand-1);
+}
+
+.dark {
+  --vp-c-brand-1: #9de9bc;
+  --vp-c-brand-2: #b6f3ce;
+  --vp-c-brand-3: #286144;
+  --vp-c-brand-soft: #123a29;
+}
+
+.VPHero .name, .VPHero .text {
+  max-width: 780px;
+  text-wrap: balance;
+}
+
+.vp-doc mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 0.2rem;
+}
+
+.vp-doc div[class*="language-"] > span.lang {
+  color: var(--vp-c-text-2);
+}

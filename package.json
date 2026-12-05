@@ -1,0 +1,1 @@
+{"name":"advanced-software-ai-systems-engineering","version":"0.1.0","private":true,"type":"module","scripts":{"dev":"vitepress dev docs","build":"vitepress build docs","preview":"vitepress preview docs","test:site":"node scripts/check-site.mjs"},"devDependencies":{"axe-core":"4.11.1","markdown-it-mathjax3":"4.3.2","playwright-core":"1.57.0","vitepress":"1.6.4"}}

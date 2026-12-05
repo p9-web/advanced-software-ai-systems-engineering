@@ -1,0 +1,60 @@
+name: Vérifier et publier le cours
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      COURSE_BASE: /${{ github.event.repository.name }}/
+      COURSE_TEST_URL: http://127.0.0.1:4173/${{ github.event.repository.name }}/
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: npm ci
+      - run: bash scripts/check-examples.sh
+      - run: npm run build
+      - run: npx playwright-core install --with-deps chromium
+      - run: |
+          npm run preview -- --host 127.0.0.1 --port 4173 --strictPort &
+          for attempt in {1..20}; do
+            if curl --fail --silent "$COURSE_TEST_URL" >/dev/null; then
+              npm run test:site
+              exit $?
+            fi
+            sleep 1
+          done
+          exit 1
+      - if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs/.vitepress/dist
+
+  deploy:
+    needs: verify
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
