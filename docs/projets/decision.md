@@ -1,5 +1,16 @@
 # P4 · Décision et mise en service
 
+Deux appareils peuvent tomber en panne. A paraît prioritaire et peut être entretenu à 10 h ou 11 h. B ne peut être entretenu qu’à 10 h. Tu as un technicien et les deux interventions ont une valeur positive.
+
+**Ta décision.** Prends un instant pour établir un horaire. Puis imagine qu’un membre réserve A à 11 h juste avant que tu enregistres le plan. Qu’est-ce qui doit encore être vrai lorsque le système confirme ce plan ?
+
+<details>
+<summary>Comparer ton plan et préparer la suite</summary>
+
+Commencer par fixer A à 10 h élimine B. Fixer B à 10 h et A à 11 h permet les deux interventions. Une réservation confirmée dans l’intervalle rend ce plan obsolète. Le planificateur doit donc vérifier de nouveau les contraintes au moment de l’écriture et être capable de repartir de l’état courant.
+
+</details>
+
 ## Mandat
 
 Atelier dispose d’un technicien et de quelques créneaux. La maintenance doit avoir lieu pendant un créneau admissible afin de respecter les réservations de P1, tandis que les interventions retenues sont transmises selon P2. Le risque estimé par P3 entre dans la décision, avec une option de revue humaine quand l’estimation est fragile. Tu dois pouvoir défendre le système devant une personne responsable des opérations, reproduire son résultat et revenir à la règle existante.

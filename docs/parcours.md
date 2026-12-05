@@ -2,9 +2,20 @@
 
 Le fil conducteur est un service de réservation et de maintenance d’équipements. Tu pars d’un invariant que le système doit préserver, puis tu ajoutes les mécanismes d’exploitation et d’IA à mesure que leur valeur devient mesurable. Le choix de ce domaine permet de mettre à profit tes acquis en développement frontend et en conception d’interactions. Une interface est facultative dans les projets. Les contrats, preuves, tests et mesures constituent les livrables centraux.
 
-## Choisis ton point d’entrée
+## Entre par une mission
 
-Commence par la remise à niveau en mathématiques. Écris les unités, développe les calculs à la main, puis vérifie avec Python. Alterne cette remise à niveau avec le projet de réservation lorsque tu veux avancer sur du code. Si tu maîtrises déjà une leçon, tente directement son épreuve de transfert avant de lire le corrigé.
+Tu peux démarrer sans installation par [l’incident de double réservation](./premiere-enquete). Les premières questions partent d’une intuition d’interface, remontent au serveur et aboutissent à une preuve que tu peux reproduire.
+
+| Si tu veux résoudre… | Ouvre… | Quand consulter la théorie |
+|---|---|---|
+| Deux confirmations pour le même équipement | [P1 · Réservation concurrente](./projets/reservation) | Quand la disponibilité affichée et la réservation confirmée se contredisent, lis [les transactions](./cours/distribution). |
+| Un effet dupliqué après une panne | [P2 · Livraison et exploitation](./projets/exploitation) | Quand tu dois choisir quoi compter et quoi alerter, ouvre [l’exploitation](./cours/exploitation). |
+| Des alertes de maintenance qui mobilisent une équipe | [P3 · Maintenance](./projets/maintenance) | Quand tu hésites sur la valeur d’une alerte rare, travaille [les probabilités](./cours/probabilites), puis [le premier modèle](./cours/ml). |
+| Un meilleur plan sur papier qui ne tient plus au moment d’agir | [P4 · Décision](./projets/decision) | Quand il faut concilier les contraintes et la valeur, ouvre [l’optimisation](./cours/decision). |
+
+## Retrouve les notions au moment où tu en as besoin
+
+Le tableau ci-dessous sert de carte de référence. Tu peux attaquer une mission, te servir d’un exemple corrigé quand tu bloques, puis revenir à ton scénario. Pour les mathématiques, commence par les unités et un exemple calculé à la main.
 
 | Bloc | Leçons et prérequis | Preuve attendue |
 |---|---|---|

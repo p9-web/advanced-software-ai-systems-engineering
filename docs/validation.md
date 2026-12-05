@@ -26,3 +26,7 @@ Les validations reproductibles sont détaillées dans le README des sources et d
 - Les 14 scripts d’exemples et les sept tests unitaires s’exécutent. Le planificateur terminal vérifie 100 cas contre un oracle et teste le rejet atomique d’un plan obsolète et le relais de l’outbox.
 - Les quatre constats de la revue contradictoire ont été traités. Le code HTTP 400 est commun à P1 et à la leçon backend. Le gain est normalisé par appareil-semaine. P1 vérifie l’écriture persistée. P4 compare deux solveurs puis vérifie l’engagement et le repli.
 - Le workflow de publication est versionné. Son exécution distante et les URL GitHub Pages restent à vérifier lors de la mise en ligne.
+
+## Révision de l’entrée du parcours
+
+La première impression signalée après publication était celle d’une documentation aride. L’entrée est désormais un incident à reproduire et à expliquer. Le navigateur présente trois traces déterministes. Le cas défectueux permet deux confirmations, le correctif refuse un chevauchement et le contrôle laisse passer deux créneaux adjacents. Les leçons existantes servent de références accessibles depuis les missions.

@@ -25,7 +25,8 @@ const projects = [
 ]
 const sidebar = [
   {text: 'Parcours', items: [
-    {text: 'Mode d’emploi', link: '/parcours'},
+    {text: 'Première enquête', link: '/premiere-enquete'},
+    {text: 'Missions et progression', link: '/parcours'},
     {text: 'Référentiels et diagnostic', link: '/conception'},
     {text: 'Journal et validation', link: '/validation'}
   ]},
@@ -43,6 +44,7 @@ export default defineConfig({
   themeConfig: {
     siteTitle: 'Software & AI Systems',
     nav: [
+      {text: 'Commencer', link: '/premiere-enquete'},
       {text: 'Parcours', link: '/parcours'},
       {text: 'Cours', link: '/cours/mathematiques'},
       {text: 'Projets', link: '/projets/'}

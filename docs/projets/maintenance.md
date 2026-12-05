@@ -1,5 +1,16 @@
 # P3 · Aide à la maintenance
 
+L’atelier reçoit une proposition de modèle qui annonce « 95 % de bonnes prédictions ». La semaine dernière, 5 des 100 appareils sont tombés en panne. Ton équipe a le temps d’inspecter 6 appareils par semaine.
+
+**Ta décision.** Si tu pouvais poser une seule question avant d’accepter un essai, demanderais-tu le taux de réussite global, le nombre de pannes dans les six premières alertes ou une autre mesure ? Écris le coût d’une inspection inutile et celui d’une panne manquée, même avec des valeurs fictives.
+
+<details>
+<summary>Vérifier ce que valent les 95 %</summary>
+
+Une règle qui ne signale jamais de panne obtient déjà 95 % sur cette semaine. Le classement des six premières alertes tient compte de la capacité de l’atelier. Le projet ajoute un coût explicite, une référence et un test sur des semaines ultérieures pour appuyer une décision reproductible.
+
+</details>
+
 ## Mandat
 
 Atelier envisage d’inspecter un équipement avant une panne. Chaque semaine, un opérateur pourrait inspecter les équipements jugés à risque. Compare plusieurs politiques de sélection en séparant le développement de la mesure finale. La population cible est le parc simulé des 16 machines pendant des semaines futures. Une généralisation à des équipements jamais mesurés poserait un autre problème.
