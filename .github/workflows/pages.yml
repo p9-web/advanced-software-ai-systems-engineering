@@ -26,7 +26,8 @@ jobs:
       - run: npm ci
       - run: bash scripts/check-examples.sh
       - run: npm run build
-      - run: npx playwright-core install --with-deps chromium
+      - name: Utiliser Chrome installé sur le runner
+        run: command -v google-chrome | sed 's/^/CHROMIUM_PATH=/' >> "$GITHUB_ENV"
       - run: |
           npm run preview -- --host 127.0.0.1 --port 4173 --strictPort &
           for attempt in {1..20}; do
@@ -56,5 +57,8 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - id: deployment
         uses: actions/deploy-pages@v4
