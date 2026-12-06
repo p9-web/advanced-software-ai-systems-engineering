@@ -1,4 +1,10 @@
+<script setup>
+import VisualExperiment from "../.vitepress/theme/VisualExperiment.vue"
+</script>
+
 # Probabilités et statistique
+
+<VisualExperiment subject="bayes" />
 
 **Prérequis** — Fractions, ensembles, fonctions et sommes. Voir [Mathématiques](./mathematiques).
 

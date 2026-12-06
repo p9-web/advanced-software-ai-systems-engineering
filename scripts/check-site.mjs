@@ -89,6 +89,17 @@ try {
   await page.keyboard.press('Escape')
   await page.getByRole('searchbox').waitFor({state: 'hidden'})
 
+  for (const [slug, initial, key, expected] of [
+    ['mathematiques', '60 min', 'End', 'peuvent être confirmées'],
+    ['probabilites', '26,9', 'Home', '15,4']
+  ]) {
+    await page.goto(new URL('cours/' + slug + '.html', host).href)
+    const panel = page.locator('figure.experiment')
+    await panel.getByText(initial, {exact: false}).first().waitFor()
+    await panel.getByRole('slider').press(key)
+    await panel.locator('[aria-live]').filter({hasText: expected}).waitFor()
+  }
+
   for (const error of errors) failures.push(`Browser error: ${error}`)
   if (failures.length) throw new Error(failures.join('\n'))
   console.log(`${routes.length} pages, two viewports, internal links and anchors, search, keyboard entry and WCAG axe checks passed.`)

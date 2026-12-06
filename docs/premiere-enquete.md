@@ -34,6 +34,10 @@ Le bouton évite une deuxième soumission dans le même onglet. Deux personnes p
 
 Ce que tu viens de formuler est un **invariant de concurrence**. Pour le mettre en défaut, une seule séquence suffit. Pour défendre le correctif, il faut examiner les états qu’il peut produire. Cette distinction va guider le reste de ton travail.
 
+## Mets la règle à l’épreuve
+
+[Compare les deux créneaux sur une ligne du temps](./cours/mathematiques) en faisant varier le départ de B. À quel instant exact le conflit disparaît-il ?
+
 ## Choisis ta suite
 
 - [Reproduire l’incident sur SQLite](./projets/reservation). Deux clients écrivent dans la même base. Ta preuve est le résultat vu depuis une troisième connexion.

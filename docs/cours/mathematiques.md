@@ -1,4 +1,10 @@
+<script setup>
+import VisualExperiment from "../.vitepress/theme/VisualExperiment.vue"
+</script>
+
 # Mathématiques pour raisonner sur un système
+
+<VisualExperiment subject="interval" />
 
 **Prérequis** — Calcul arithmétique, compréhension d’une fonction en programmation. Les notions de calcul différentiel sont reprises depuis leur définition.
 
