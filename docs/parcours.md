@@ -2,30 +2,17 @@
 
 Le fil conducteur est un service de réservation et de maintenance d’équipements. Tu pars d’un invariant que le système doit préserver, puis tu ajoutes les mécanismes d’exploitation et d’IA à mesure que leur valeur devient mesurable. Le choix de ce domaine permet de mettre à profit tes acquis en développement frontend et en conception d’interactions. Une interface est facultative dans les projets. Les contrats, preuves, tests et mesures constituent les livrables centraux.
 
-## Entre par une mission
+## Du premier calcul au projet terminal
 
-Tu peux démarrer sans installation par [l’incident de double réservation](./premiere-enquete). Les premières questions partent d’une intuition d’interface, remontent au serveur et aboutissent à une preuve que tu peux reproduire.
+[Commence par mesurer une réservation](./cours/bases). Les boutons **Suivant** et le menu latéral suivent ensuite le même chemin. Si tu maîtrises déjà une étape, vérifie-le avec son exercice de sortie et passe à la suivante.
 
-| Si tu veux résoudre… | Ouvre… | Quand consulter la théorie |
+| Étape | Ordre de travail | Pourquoi cet ordre |
 |---|---|---|
-| Deux confirmations pour le même équipement | [P1 · Réservation concurrente](./projets/reservation) | Quand la disponibilité affichée et la réservation confirmée se contredisent, lis [les transactions](./cours/distribution). |
-| Un effet dupliqué après une panne | [P2 · Livraison et exploitation](./projets/exploitation) | Quand tu dois choisir quoi compter et quoi alerter, ouvre [l’exploitation](./cours/exploitation). |
-| Des alertes de maintenance qui mobilisent une équipe | [P3 · Maintenance](./projets/maintenance) | Quand tu hésites sur la valeur d’une alerte rare, travaille [les probabilités](./cours/probabilites), puis [le premier modèle](./cours/ml). |
-| Un meilleur plan sur papier qui ne tient plus au moment d’agir | [P4 · Décision](./projets/decision) | Quand il faut concilier les contraintes et la valeur, ouvre [l’optimisation](./cours/decision). |
-
-## Retrouve les notions au moment où tu en as besoin
-
-Le tableau ci-dessous sert de carte de référence. Tu peux attaquer une mission, te servir d’un exemple corrigé quand tu bloques, puis revenir à ton scénario. Pour les mathématiques, commence par les unités et un exemple calculé à la main.
-
-| Bloc | Leçons et prérequis | Preuve attendue |
-|---|---|---|
-| Fondements | [Mathématiques](./cours/mathematiques), puis [probabilités](./cours/probabilites) et [algorithmique](./cours/algorithmes). Prérequis de départ : savoir lire et écrire une fonction. | Reconstituer un gradient, comparer deux événements conditionnels et justifier la complexité d’un algorithme par un invariant et un contre-exemple. |
-| Service transactionnel | [Backend et systèmes](./cours/systemes), [distribution](./cours/distribution) et [méthodes formelles](./cours/formel). Utiliser les invariants et la logique du premier bloc. | Reproduire un entrelacement fautif, le corriger et montrer par exploration bornée et tests concurrents que la propriété tient dans le périmètre annoncé. |
-| Service observable | [Données](./cours/donnees) et [SRE](./cours/exploitation). Partir du service transactionnel. | Rejouer une livraison dupliquée, inspecter les traces, calculer le budget d’erreur et démontrer la récupération. |
-| Expériences et prédiction | [Expérimentation](./cours/experimentation), [ML](./cours/ml) et [deep learning](./cours/deep). Utiliser probabilités, données et gradient. | Comparer des baselines avec partition temporelle et métriques alignées sur le coût. Vérifier numériquement une dérivée avant de lancer l’entraînement. |
-| Décision et évaluation | [IA symbolique](./cours/symbolique), [optimisation](./cours/decision) et [évaluation scientifique](./cours/evaluation). Utiliser algorithmique, expérimentation et ML. | Produire une décision réalisable, comparer à un oracle fini et défendre un seuil de mise en service avec incertitude et règle de repli. |
-
-Les branches « méthodes formelles » et « algorithmique → IA symbolique » peuvent avancer parallèlement à l’apprentissage automatique. Les projets [P1 à P4](./projets/) réunissent ces branches.
+| Fondements | [Mesurer et comparer](./cours/bases) → [Mathématiques](./cours/mathematiques) → [Probabilités et statistiques](./cours/probabilites) → [Algorithmique](./cours/algorithmes) | Les unités, fonctions et conditions donnent un sens aux formules. Les sommes et les preuves servent ensuite à raisonner sur les algorithmes. |
+| Construire un service fiable | [Backend et systèmes](./cours/systemes) → [Méthodes formelles](./cours/formel) → [Concurrence et distribution](./cours/distribution) → [Rejouer l’incident](./premiere-enquete) → [P1 · Réservation](./projets/reservation) | Un processus exécute une requête. Un modèle décrit ses états autorisés. Tu peux alors analyser deux requêtes simultanées et tester leur implémentation. |
+| Faire fonctionner le service | [Ingénierie des données](./cours/donnees) → [Observabilité et SRE](./cours/exploitation) → [P2 · Exploitation](./projets/exploitation) | Tu apprends d’abord ce qu’un événement représente, puis tu utilises ces événements pour mesurer le comportement du service. |
+| Apprendre à partir des données | [Méthodologie expérimentale](./cours/experimentation) → [Apprentissage automatique](./cours/ml) → [Apprentissage profond](./cours/deep) → [Évaluation scientifique de l’IA](./cours/evaluation) → [P3 · Maintenance](./projets/maintenance) | Avant d’entraîner un modèle, tu poses la comparaison. Avant de le recommander, tu vérifies sur des données réservées ce qu’il apporte. |
+| Passer de la prédiction à la décision | [IA symbolique](./cours/symbolique) → [Optimisation et décision](./cours/decision) → [P4 · Décision](./projets/decision) | Tu représentes les actions possibles, puis tu optimises leur choix sous contrainte. Le dernier projet réunit prédiction, planification et transaction. |
 
 ## Vérifie la maîtrise
 
@@ -46,7 +33,7 @@ Les exemples utilisent Python 3.11+ et des données synthétiques. Depuis la rac
 
 ## Quel niveau vise ce parcours ?
 
-La cible est une maîtrise comparable, dans les disciplines étudiées, à celle attendue à la sortie d’un baccalauréat en génie logiciel. La spécialisation en systèmes d’IA s’ajoute à ce socle. La version actuelle offre quatorze introductions appliquées et quatre projets. Leur réussite laisse ouvertes plusieurs compétences du premier cycle. Ton expérience frontend peut fournir des preuves pour certains acquis, sans présumer de tes connaissances en systèmes, en mathématiques ou en pratique professionnelle.
+La cible est une maîtrise comparable, dans les disciplines étudiées, à celle attendue à la sortie d’un baccalauréat en génie logiciel. La spécialisation en systèmes d’IA s’ajoute à ce socle. La version actuelle offre une leçon de remise à niveau et quatorze introductions appliquées et quatre projets. Leur réussite laisse ouvertes plusieurs compétences du premier cycle. Ton expérience frontend peut fournir des preuves pour certains acquis, sans présumer de tes connaissances en systèmes, en mathématiques ou en pratique professionnelle.
 
 Deux points de comparaison guident cette appréciation. Le référentiel ACM/IEEE SE2014 détaille les acquis par domaine et par niveau cognitif. Le programme de l’Université Laval donne un repère québécois concret, avec notamment des mathématiques pour l’ingénierie, des circuits logiques, une méthodologie de conception et un stage. [SE2014, chapitre 4](https://www.acm.org/binaries/content/assets/education/se2014.pdf) · [Baccalauréat en génie logiciel de l’Université Laval](https://www.fsg.ulaval.ca/etudes/programmes-detudes/baccalaureat-en-genie-logiciel)
 

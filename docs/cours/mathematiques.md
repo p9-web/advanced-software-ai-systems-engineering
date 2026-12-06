@@ -16,6 +16,8 @@ Une réservation finit à 11 h et la suivante commence à 11 h. Si ton code les 
 
 Une grandeur conserve son unité lors d’une conversion. Pour une pompe de 2 kW utilisée 45 minutes, l’énergie est 2 × (45/60) = 1,5 kWh. Une fonction affine f(x) = ax + b modélise un coût unitaire a et une composante fixe b. Si un atelier paie 15 $ par intervention et 2 $ par heure d’immobilisation, une immobilisation de 12 h coûte 39 $. Résoudre 15 + 2x ≤ 40 donne x ≤ 12,5 h. Si les heures sont facturées par blocs entiers, la plus grande valeur entière admissible est 12.
 
+Multiplier une quantité par elle-même plusieurs fois conduit aux puissances. Par exemple, trois divisions successives par deux multiplient la quantité par (1/2)³ = 1/8. Pour décrire cette évolution à des instants intermédiaires, on emploie l’exponentielle. La notation exp(x) désigne la puissance de base e (environ 2,718) et d’exposant x. Le logarithme naturel ln retrouve cet exposant : ln(exp(x)) = x.
+
 Une fonction exponentielle f(t) = A exp(kt) multiplie la quantité par le même facteur quand t augmente d’une unité. Si un indicateur décroît de moitié en trois jours, exp(3k) = 1/2, donc k = −ln(2)/3. L’indicateur vaut A/4 après six jours. Le logarithme naturel annule l’exponentielle pour un argument positif. Dans un modèle probabiliste, on peut additionner les logarithmes de probabilités strictement positives au lieu de multiplier une longue suite de petits nombres.
 
 ## Logique, ensembles et relations

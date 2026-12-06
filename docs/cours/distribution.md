@@ -2,7 +2,20 @@
 
 Deux membres voient le même banc disponible et réservent au même instant. Chaque écran affiche une confirmation. Comment deux requêtes qui fonctionnent parfaitement seules peuvent-elles produire un calendrier impossible ? La concurrence étudie ces interactions. Tu suivras les lectures, les écritures et les réponses pour trouver où protéger la décision, y compris quand une panne laisse le client dans le doute.
 
-**Prérequis** — intervalles, atomicité d'un contrat et processus. **Preuves de maîtrise** — lire un historique concurrent, préserver un invariant en présence de reprises, distinguer cohérence et disponibilité.
+**Prérequis** — intervalles, états d’un modèle et processus. **Preuves de maîtrise** — lire un historique concurrent, préserver un invariant en présence de reprises, distinguer cohérence et disponibilité.
+
+## D’une réservation à une transaction
+
+Imagine une table dont chaque ligne contient le banc, le début et la fin d’une réservation. SQL est le langage qui permet de lire et de modifier ces lignes. Pour un premier essai sur papier, suppose que la table contient la ligne `('A', 9, 11)`. La requête suivante cherche les réservations qui entrent en conflit avec une demande pour le banc A de 10 h à midi.
+
+```sql
+SELECT * FROM reservation
+WHERE equipment = 'A' AND start_at < 12 AND end_at > 10;
+```
+
+`SELECT` lit les lignes, `WHERE` garde celles qui satisfont la condition et `AND` exige que tous les tests soient vrais. Ici la ligne existante est retenue. Avec une demande de 11 h à midi, la dernière comparaison devient `end_at > 11` et la ligne est écartée. C’est le test d’intersection du chapitre de mathématiques.
+
+Pour accepter un créneau libre, le programme doit encore ajouter une ligne avec `INSERT`. Une **transaction** regroupe des opérations : `BEGIN` ouvre la transaction, `COMMIT` valide ses effets et `ROLLBACK` les annule. Il reste une difficulté : entre la lecture et l’écriture, que peut voir une autre transaction ? C’est la question de l’isolation que tu vas examiner.
 
 ## Entrelacements et invariants
 

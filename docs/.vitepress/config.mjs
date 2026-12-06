@@ -1,37 +1,128 @@
 import { defineConfig } from 'vitepress'
 
-const lessons = [
-  ['Mathématiques', 'mathematiques'],
-  ['Probabilités et statistiques', 'probabilites'],
-  ['Algorithmique', 'algorithmes'],
-  ['Backend et systèmes', 'systemes'],
-  ['Concurrence et distribution', 'distribution'],
-  ['Méthodes formelles', 'formel'],
-  ['Ingénierie des données', 'donnees'],
-  ['Observabilité et SRE', 'exploitation'],
-  ['Méthodologie expérimentale', 'experimentation'],
-  ['Apprentissage automatique', 'ml'],
-  ['Apprentissage profond', 'deep'],
-  ['IA symbolique', 'symbolique'],
-  ['Optimisation et décision', 'decision'],
-  ['Évaluation scientifique de l’IA', 'evaluation']
-]
-const projects = [
-  ['Vue d’ensemble', ''],
-  ['Réservation', 'reservation'],
-  ['Exploitation', 'exploitation'],
-  ['Maintenance', 'maintenance'],
-  ['Décision', 'decision']
-]
 const sidebar = [
-  {text: 'Parcours', items: [
-    {text: 'Première enquête', link: '/premiere-enquete'},
-    {text: 'Missions et progression', link: '/parcours'},
-    {text: 'Référentiels et diagnostic', link: '/conception'},
-    {text: 'Journal et validation', link: '/validation'}
-  ]},
-  {text: 'Cours', items: lessons.map(([text, slug]) => ({text, link: '/cours/' + slug}))},
-  {text: 'Projets', items: projects.map(([text, slug]) => ({text, link: '/projets/' + slug}))}
+  {
+    "text": "Fondements",
+    "items": [
+      {
+        "text": "Mesurer et comparer",
+        "link": "/cours/bases"
+      },
+      {
+        "text": "Mathématiques",
+        "link": "/cours/mathematiques"
+      },
+      {
+        "text": "Probabilités et statistiques",
+        "link": "/cours/probabilites"
+      },
+      {
+        "text": "Algorithmique",
+        "link": "/cours/algorithmes"
+      }
+    ]
+  },
+  {
+    "text": "Construire un service fiable",
+    "items": [
+      {
+        "text": "Backend et systèmes",
+        "link": "/cours/systemes"
+      },
+      {
+        "text": "Méthodes formelles",
+        "link": "/cours/formel"
+      },
+      {
+        "text": "Concurrence et distribution",
+        "link": "/cours/distribution"
+      },
+      {
+        "text": "Rejouer l’incident",
+        "link": "/premiere-enquete"
+      },
+      {
+        "text": "P1 · Réservation",
+        "link": "/projets/reservation"
+      }
+    ]
+  },
+  {
+    "text": "Faire fonctionner le service",
+    "items": [
+      {
+        "text": "Ingénierie des données",
+        "link": "/cours/donnees"
+      },
+      {
+        "text": "Observabilité et SRE",
+        "link": "/cours/exploitation"
+      },
+      {
+        "text": "P2 · Exploitation",
+        "link": "/projets/exploitation"
+      }
+    ]
+  },
+  {
+    "text": "Apprendre à partir des données",
+    "items": [
+      {
+        "text": "Méthodologie expérimentale",
+        "link": "/cours/experimentation"
+      },
+      {
+        "text": "Apprentissage automatique",
+        "link": "/cours/ml"
+      },
+      {
+        "text": "Apprentissage profond",
+        "link": "/cours/deep"
+      },
+      {
+        "text": "Évaluation scientifique de l’IA",
+        "link": "/cours/evaluation"
+      },
+      {
+        "text": "P3 · Maintenance",
+        "link": "/projets/maintenance"
+      }
+    ]
+  },
+  {
+    "text": "Passer de la prédiction à la décision",
+    "items": [
+      {
+        "text": "IA symbolique",
+        "link": "/cours/symbolique"
+      },
+      {
+        "text": "Optimisation et décision",
+        "link": "/cours/decision"
+      },
+      {
+        "text": "P4 · Décision",
+        "link": "/projets/decision"
+      }
+    ]
+  },
+  {
+    "text": "Repères",
+    "items": [
+      {
+        "text": "Vue d’ensemble des projets",
+        "link": "/projets/"
+      },
+      {
+        "text": "Référentiels et diagnostic",
+        "link": "/conception"
+      },
+      {
+        "text": "Journal et validation",
+        "link": "/validation"
+      }
+    ]
+  }
 ]
 
 export default defineConfig({
@@ -44,9 +135,9 @@ export default defineConfig({
   themeConfig: {
     siteTitle: 'Software & AI Systems',
     nav: [
-      {text: 'Commencer', link: '/premiere-enquete'},
+      {text: 'Commencer', link: '/cours/bases'},
       {text: 'Parcours', link: '/parcours'},
-      {text: 'Cours', link: '/cours/mathematiques'},
+      {text: 'Cours', link: '/cours/bases'},
       {text: 'Projets', link: '/projets/'}
     ],
     sidebar,

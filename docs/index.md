@@ -3,13 +3,13 @@ layout: home
 hero:
   name: Deux personnes. Un seul banc.
   text: Les deux ont reçu une confirmation.
-  tagline: Rejoue l’incident, trouve où la réservation déraille et mets ton correctif à l’épreuve. C’est la première enquête du cours Advanced Software & AI Systems Engineering.
+  tagline: Pars d’un créneau sur une ligne du temps. Apprends à exprimer ses règles, puis découvre comment deux requêtes peuvent les enfreindre.
   actions:
     - theme: brand
-      text: Rejouer l’incident
-      link: /premiere-enquete
+      text: Commencer par les bases
+      link: /cours/bases
     - theme: alt
-      text: Voir les missions
+      text: Voir la progression
       link: /parcours
 features:
   - title: Réparer le calendrier
