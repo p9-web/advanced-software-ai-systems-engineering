@@ -1,5 +1,7 @@
 # Ingénierie et qualité des données
 
+À 8 h, le système doit décider si une machine mérite une inspection. À 10 h arrive une mesure prise à 7 h. Quand tu reconstruiras le passé pour entraîner le modèle, cette mesure devra-t-elle figurer dans les informations disponibles à 8 h ? L’ingénierie des données permet de répondre à ce genre de question. Une jointure mal datée peut faire paraître excellent un modèle qui échouera dès sa mise en service.
+
 **Prérequis** — contrats backend, transactions et statistiques descriptives. **Preuves de maîtrise** — définir le grain d'une table, construire une transformation rejouable et éviter la fuite temporelle.
 
 ## Du journal d'événements aux faits

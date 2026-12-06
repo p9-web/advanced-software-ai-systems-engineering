@@ -1,5 +1,7 @@
 # Évaluation scientifique des systèmes d'IA
 
+Ton modèle déclenche moins de fausses alertes, mais il manque aussi davantage de pannes. Faut-il le mettre en service ? Pour le décider, tu vas traduire ces erreurs en coûts, comparer les politiques sur les mêmes appareils et mesurer l’incertitude du gain. Au terme du chapitre, tu devras pouvoir défendre le lancement ou le report avec une règle fixée avant de voir les résultats.
+
 **Prérequis** — Probabilités, statistiques et [Apprentissage automatique](./ml). Apprends à préciser une affirmation, la tester avec une comparaison appariée et traduire l'incertitude en décision de mise en service. Le protocole sert aux modèles prédictifs, aux règles et aux solveurs.
 
 ## Une hypothèse réfutable

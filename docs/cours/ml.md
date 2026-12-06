@@ -1,5 +1,7 @@
 # Apprentissage automatique
 
+Chaque lundi, l’équipe choisit les appareils à inspecter. Elle possède l’historique des mesures et sait lesquels sont tombés en panne les semaines précédentes. Comment apprendre de ces exemples pour classer les appareils de cette semaine ? C’est le problème d’apprentissage supervisé que tu vas construire. Tu compareras ton modèle à une règle simple pour déterminer ce que l’entraînement apporte réellement.
+
 **Prérequis** — Vecteurs, produit scalaire, fonctions dérivables et probabilités conditionnelles. À la fin du bloc, tu dois pouvoir entraîner un modèle simple, reconstituer son gradient et expliquer ce que ton test permet d'affirmer.
 
 ## De la demande métier à un jeu de données

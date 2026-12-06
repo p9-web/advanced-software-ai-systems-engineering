@@ -4,6 +4,8 @@ import VisualExperiment from "../.vitepress/theme/VisualExperiment.vue"
 
 # Probabilités et statistique
 
+Le voyant d’une machine passe au rouge. Le chef d’atelier doit décider s’il interrompt une réservation pour l’inspecter. Savoir que le capteur détecte neuf pannes sur dix ne dit pas encore quelle proportion des voyants rouges annoncent une panne. Les probabilités conditionnelles permettent de changer de point de vue. Tu vas voir la réponse se déplacer sur un graphique quand les pannes deviennent plus fréquentes.
+
 <VisualExperiment subject="bayes" />
 
 **Prérequis** — Fractions, ensembles, fonctions et sommes. Voir [Mathématiques](./mathematiques).

@@ -1,5 +1,7 @@
 # Concurrence, transactions et systèmes distribués
 
+Deux membres voient le même banc disponible et réservent au même instant. Chaque écran affiche une confirmation. Comment deux requêtes qui fonctionnent parfaitement seules peuvent-elles produire un calendrier impossible ? La concurrence étudie ces interactions. Tu suivras les lectures, les écritures et les réponses pour trouver où protéger la décision, y compris quand une panne laisse le client dans le doute.
+
 **Prérequis** — intervalles, atomicité d'un contrat et processus. **Preuves de maîtrise** — lire un historique concurrent, préserver un invariant en présence de reprises, distinguer cohérence et disponibilité.
 
 ## Entrelacements et invariants

@@ -1,5 +1,7 @@
 # Réseaux neuronaux et apprentissage profond
 
+Deux capteurs binaires surveillent une machine. Chacun peut afficher 0 ou 1 en fonctionnement normal, mais leur désaccord signale un défaut. Comment un réseau peut-il apprendre cette relation ? Tu suivras une mesure depuis l’entrée jusqu’à la prédiction, puis tu remonteras le calcul pour voir quel poids modifier. Ce trajet rend possible un diagnostic concret quand un réseau s’entraîne sans jamais progresser.
+
 **Prérequis** — [Apprentissage automatique](./ml), calcul différentiel et produit matriciel. Ce bloc traite de réseaux prédictifs sur données tabulaires ou séquentielles. Il mène à une expérience qui isole l'effet d'une architecture.
 
 ## Graphe de calcul et représentation

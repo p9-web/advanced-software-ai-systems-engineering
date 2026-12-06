@@ -1,5 +1,7 @@
 # Méthodes formelles et vérification
 
+Tu peux lancer cent fois un test de réservation et obtenir cent succès, alors qu’un ordre précis des opérations suffit à créer deux propriétaires du même banc. Comment chercher cet ordre sans attendre qu’il survienne par chance ? Les méthodes formelles décrivent les états possibles et les transitions autorisées. Tu construiras un modèle assez petit pour explorer ses chemins et comprendre exactement ce que ta vérification couvre.
+
 **Prérequis** — Quantificateurs et induction. Voir [Mathématiques](./mathematiques). Le cas d’étude prépare l’analyse des interleavings en [Concurrence et systèmes distribués](./distribution).
 
 **Compétences** — Définir états et transitions, distinguer sécurité et progrès, produire un contre-exemple minimal, démontrer un invariant et relier une spécification au système réel.

@@ -4,6 +4,8 @@ import VisualExperiment from "../.vitepress/theme/VisualExperiment.vue"
 
 # Mathématiques pour raisonner sur un système
 
+Une réservation finit à 11 h et la suivante commence à 11 h. Si ton code les déclare incompatibles, quelqu’un perd un créneau disponible. Ici, les mathématiques servent d’abord à traduire une règle de l’atelier en une condition assez précise pour être testée. Commence par déplacer le créneau sur le dessin. L’inégalité viendra ensuite donner un sens exact à ce que tu vois.
+
 <VisualExperiment subject="interval" />
 
 **Prérequis** — Calcul arithmétique, compréhension d’une fonction en programmation. Les notions de calcul différentiel sont reprises depuis leur définition.

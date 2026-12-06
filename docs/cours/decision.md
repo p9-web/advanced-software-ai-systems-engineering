@@ -1,5 +1,7 @@
 # Optimisation et systèmes décisionnels
 
+Un technicien peut faire une seule visite avant midi. Une machine a une forte probabilité de panne, une autre est moins fragile mais son arrêt immobiliserait tout l’atelier. Laquelle inspecter en premier ? L’optimisation te permet de traduire les conséquences et les contraintes en une décision vérifiable. Ici, tu construiras un petit calendrier dont tu pourras contrôler l’optimalité à la main avant de faire confiance au solveur.
+
 **Prérequis** — [Apprentissage automatique](./ml), [IA symbolique](./symbolique), probabilités conditionnelles et récurrences. Ce bloc sépare trois objets que tu dois pouvoir relier dans ton projet. Le modèle prédit une distribution. La fonction d'utilité mesure les conséquences. La politique choisit une action faisable.
 
 ## Décider sous incertitude

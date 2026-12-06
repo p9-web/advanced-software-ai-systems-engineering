@@ -1,5 +1,7 @@
 # Systèmes d’exploitation et architecture backend
 
+Tu appuies sur « Réserver ». Le serveur passe l’essentiel de son temps à attendre la base de données. Pendant cette attente, peut-il traiter la réservation suivante ? La réponse dépend de la façon dont processus, entrées-sorties et files de travail sont organisés. Tu suivras une requête de l’interface jusqu’au stockage pour savoir quelle mesure prendre avant d’ajouter des serveurs.
+
 **Prérequis** — lecture de code et interfaces. **Preuves de maîtrise** — expliquer le chemin d'une requête, mesurer un goulot d'étranglement et implémenter un contrat qui protège les invariants du domaine.
 
 ## De la requête au matériel

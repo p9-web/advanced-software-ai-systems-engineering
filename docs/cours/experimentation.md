@@ -1,5 +1,7 @@
 # Méthodologie expérimentale
 
+Après une modification du service, le délai moyen de réservation baisse. Or l’atelier a aussi reçu moins de demandes cette semaine. Quelle part de l’amélioration vient réellement de ton code ? Une expérience organise la comparaison pour distinguer ces explications. Tu choisiras ce qui varie, ce qui reste comparable et quelle observation te ferait abandonner ton hypothèse.
+
 **Prérequis** — Probabilité conditionnelle, moyenne, variance et incertitude. Voir [Probabilités et statistique](./probabilites).
 
 **Compétences** — Définir un effet causal, concevoir une assignation adaptée aux dépendances, analyser un effet en unités métier, et produire un dossier reproductible.

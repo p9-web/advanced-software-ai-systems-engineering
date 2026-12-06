@@ -1,5 +1,7 @@
 # Intelligence artificielle symbolique
 
+Un technicien doit rejoindre un équipement, mais certains passages sont fermés et quelques interventions exigent une habilitation. Tu connais les règles du problème. Comment en déduire un trajet ou un plan réalisable ? L’IA symbolique représente explicitement les possibilités et les contraintes, puis cherche une solution. Cette approche te permet aussi d’expliquer quelle règle a éliminé une option.
+
 **Prérequis** — Ensembles, logique propositionnelle, graphes et structures de données. L'objectif est de construire une représentation explicite de l'état, des actions et des contraintes. Tu dois pouvoir certifier la faisabilité d'une réponse sans te fier au score du moteur qui la propose.
 
 ## Représenter un problème de recherche

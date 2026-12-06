@@ -1,5 +1,7 @@
 # Algorithmique et structures de données
 
+Un membre choisit une plage horaire dans ton interface. Le serveur doit retrouver les réservations qui pourraient entrer en conflit avec elle. Avec six entrées, tu peux parcourir la liste à la main. Avec plusieurs années d’historique, la façon de ranger les créneaux change le nombre de comparaisons nécessaires. Tu vas choisir une structure de données en fonction de la question à résoudre, puis vérifier que le gain de vitesse préserve la bonne réponse.
+
 **Prérequis** — fonctions, sommes finies et ordre total. **Preuves de maîtrise** — spécifier un problème d'intervalles, prouver la correction d'un algorithme et justifier son coût à partir des opérations exécutées.
 
 ## Poser le problème avant de choisir la structure
